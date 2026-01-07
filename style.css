@@ -1,0 +1,117 @@
+body {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    padding: 40px;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none; 
+    color: inherit;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 30px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+h1.index-title {
+    font-size: 24px;
+    font-weight: normal;
+    margin-bottom: 60px;
+    border-bottom: 2px solid #ffffff;
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+.card {
+    display: block;
+    position: relative;
+    aspect-ratio: 1 / 1;
+    border: 2px dashed #ffffff;
+    background-color: #000000;
+    transition: all 0.2s ease;
+}
+
+.card-title {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    right: 15px;
+    color: #ffffff;
+    font-size: 18px;
+    line-height: 1.3;
+}
+
+.card-title span {
+    border-bottom: 1px solid #fff;
+    padding-bottom: 2px;
+}
+
+.card-tag {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    background-color: #ffffff;
+    color: #000000;
+    padding: 4px 8px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.card:hover {
+    border-style: solid;
+    background-color: #1a1a1a;
+}
+
+.article-container {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+h1.article-title {
+    font-size: 28px;
+    font-weight: normal;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #fff;
+    padding-bottom: 20px;
+    line-height: 1.4;
+}
+
+.source-link {
+    display: inline-block;
+    margin-bottom: 50px;
+    font-size: 14px;
+    color: #cccccc;
+    border: 1px solid #555;
+    padding: 8px 12px;
+    transition: 0.2s;
+}
+
+.source-link:hover {
+    border-color: #fff;
+    color: #fff;
+}
+
+.article-content p {
+    line-height: 1.8;
+    margin-bottom: 30px;
+    text-align: justify;
+    font-size: 16px;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-top: 40px;
+    text-decoration: underline;
+    opacity: 0.7;
+}
+
+.back-btn:hover {
+    opacity: 1;
+}
